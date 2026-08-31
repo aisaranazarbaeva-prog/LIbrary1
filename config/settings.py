@@ -158,3 +158,5 @@ JAZZMIN_UI_TWEAKS = {
     "sidebar": "sidebar-dark-primary",
     "accent": "accent-info",
 }
+
+# AISARA NAZARBAEVA
